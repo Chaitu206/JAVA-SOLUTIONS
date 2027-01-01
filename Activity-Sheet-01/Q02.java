@@ -1,6 +1,6 @@
 
 import java.util.*;
-public class Q2 {
+public class Q02 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter a number: ");
